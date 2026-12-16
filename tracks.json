@@ -13,16 +13,6 @@
     "artist" : "HoliznaCC0",
     "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-after-dark.jpg",
     "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/after-dark",
-    "durationSeconds" : 171,
-    "id" : "holiznacc0-childs-play",
-    "license" : "CC0 1.0 Universal",
-    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-childs-play/master.m3u8",
-    "title" : "Childs Play"
-  },
-  {
-    "artist" : "HoliznaCC0",
-    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-after-dark.jpg",
-    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/after-dark",
     "durationSeconds" : 148.5,
     "id" : "holiznacc0-serial",
     "license" : "CC0 1.0 Universal",
