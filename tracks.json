@@ -8,5 +8,605 @@
     "license" : "Pixabay Content License",
     "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/oceanking-september/master.m3u8",
     "title" : "September"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-after-dark.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/after-dark",
+    "durationSeconds" : 71,
+    "id" : "holiznacc0-its-a-trap",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-its-a-trap/master.m3u8",
+    "title" : "ITS A TRAP"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-after-dark.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/after-dark",
+    "durationSeconds" : 171,
+    "id" : "holiznacc0-childs-play",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-childs-play/master.m3u8",
+    "title" : "Childs Play"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-after-dark.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/after-dark",
+    "durationSeconds" : 148.5,
+    "id" : "holiznacc0-serial",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-serial/master.m3u8",
+    "title" : "Serial"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-after-dark.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/after-dark",
+    "durationSeconds" : 150.8,
+    "id" : "holiznacc0-skill-test",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-skill-test/master.m3u8",
+    "title" : "Skill Test"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-after-dark.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/after-dark",
+    "durationSeconds" : 177.6,
+    "id" : "holiznacc0-wolf",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-wolf/master.m3u8",
+    "title" : "WOLF"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-ivy-vol-1.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/ivy-vol1",
+    "durationSeconds" : 177.7,
+    "id" : "holiznacc0-conditional-love",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-conditional-love/master.m3u8",
+    "title" : "Conditional Love"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-ivy-vol-1.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/ivy-vol1",
+    "durationSeconds" : 166.4,
+    "id" : "holiznacc0-i-thought-i-understood",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-i-thought-i-understood/master.m3u8",
+    "title" : "I Thought I Understood"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-ivy-vol-1.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/ivy-vol1",
+    "durationSeconds" : 202.6,
+    "id" : "holiznacc0-i-was-here",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-i-was-here/master.m3u8",
+    "title" : "I Was Here"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-ivy-vol-1.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/ivy-vol1",
+    "durationSeconds" : 244.7,
+    "id" : "holiznacc0-becoming-without-noticing",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-becoming-without-noticing/master.m3u8",
+    "title" : "Becoming Without Noticing"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-ivy-vol-1.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/ivy-vol1",
+    "durationSeconds" : 160,
+    "id" : "holiznacc0-this-body-feels-borrowed",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-this-body-feels-borrowed/master.m3u8",
+    "title" : "This Body Feels Borrowed"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-ivy-vol-2.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/ivy-vol2",
+    "durationSeconds" : 182.3,
+    "id" : "holiznacc0-river-spirit",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-river-spirit/master.m3u8",
+    "title" : "River Spirit"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-ivy-vol-2.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/ivy-vol2",
+    "durationSeconds" : 259.8,
+    "id" : "holiznacc0-i-almost-understood",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-i-almost-understood/master.m3u8",
+    "title" : "I Almost Understood"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-ivy-vol-2.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/ivy-vol2",
+    "durationSeconds" : 220.7,
+    "id" : "holiznacc0-the-heart-is-an-organ",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-the-heart-is-an-organ/master.m3u8",
+    "title" : "The Heart Is An Organ"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-ivy-vol-2.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/ivy-vol2",
+    "durationSeconds" : 164.5,
+    "id" : "holiznacc0-the-light-found-me-eventually",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-the-light-found-me-eventually/master.m3u8",
+    "title" : "The Light Found Me Eventually"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-ivy-vol-2.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/ivy-vol2",
+    "durationSeconds" : 210.6,
+    "id" : "holiznacc0-time-doesnt-ask",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-time-doesnt-ask/master.m3u8",
+    "title" : "Time Doesn't Ask"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-jade-chiptunes.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/jade-chiptunes",
+    "durationSeconds" : 136.6,
+    "id" : "holiznacc0-jade-1",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-jade-1/master.m3u8",
+    "title" : "Jade 1"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-jade-chiptunes.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/jade-chiptunes",
+    "durationSeconds" : 162.9,
+    "id" : "holiznacc0-jade-2",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-jade-2/master.m3u8",
+    "title" : "Jade 2"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-jade-chiptunes.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/jade-chiptunes",
+    "durationSeconds" : 199.6,
+    "id" : "holiznacc0-jade-3",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-jade-3/master.m3u8",
+    "title" : "Jade 3"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-jade-chiptunes.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/jade-chiptunes",
+    "durationSeconds" : 169,
+    "id" : "holiznacc0-jade-4",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-jade-4/master.m3u8",
+    "title" : "Jade 4"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-jade-chiptunes.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/jade-chiptunes",
+    "durationSeconds" : 127.8,
+    "id" : "holiznacc0-jade-5",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-jade-5/master.m3u8",
+    "title" : "Jade 5"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-moon-stone-chiptunes.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/moon-stone-chiptunes",
+    "durationSeconds" : 144.5,
+    "id" : "holiznacc0-moon-stone-1",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-moon-stone-1/master.m3u8",
+    "title" : "Moon Stone 1"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-moon-stone-chiptunes.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/moon-stone-chiptunes",
+    "durationSeconds" : 159.5,
+    "id" : "holiznacc0-moon-stone-2",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-moon-stone-2/master.m3u8",
+    "title" : "Moon Stone 2"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-moon-stone-chiptunes.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/moon-stone-chiptunes",
+    "durationSeconds" : 174.5,
+    "id" : "holiznacc0-moon-stone-3",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-moon-stone-3/master.m3u8",
+    "title" : "Moon Stone 3"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-moon-stone-chiptunes.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/moon-stone-chiptunes",
+    "durationSeconds" : 161.7,
+    "id" : "holiznacc0-moon-stone-4",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-moon-stone-4/master.m3u8",
+    "title" : "Moon Stone 4"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-moon-stone-chiptunes.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/moon-stone-chiptunes",
+    "durationSeconds" : 182.4,
+    "id" : "holiznacc0-moon-stone-5",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-moon-stone-5/master.m3u8",
+    "title" : "Moon Stone 5"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-nature-spirit.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/nature-spirit",
+    "durationSeconds" : 150.8,
+    "id" : "holiznacc0-kodama",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-kodama/master.m3u8",
+    "title" : "Kodama"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-nature-spirit.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/nature-spirit",
+    "durationSeconds" : 193.1,
+    "id" : "holiznacc0-kitsune",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-kitsune/master.m3u8",
+    "title" : "Kitsune"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-nature-spirit.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/nature-spirit",
+    "durationSeconds" : 148.4,
+    "id" : "holiznacc0-tengu",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-tengu/master.m3u8",
+    "title" : "Tengu"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-nature-spirit.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/nature-spirit",
+    "durationSeconds" : 204.1,
+    "id" : "holiznacc0-tanuki",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-tanuki/master.m3u8",
+    "title" : "Tanuki"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-nature-spirit.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/nature-spirit",
+    "durationSeconds" : 187.5,
+    "id" : "holiznacc0-tsukumogami",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-tsukumogami/master.m3u8",
+    "title" : "Tsukumogami"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-nature-spirit.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/nature-spirit",
+    "durationSeconds" : 176.6,
+    "id" : "holiznacc0-yuki-onna",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-yuki-onna/master.m3u8",
+    "title" : "Yuki-onna"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-ocean-memory-lo-fi-chill.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/ocean-memory-lo-fi-chill",
+    "durationSeconds" : 150.8,
+    "id" : "holiznacc0-ocean-memory",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-ocean-memory/master.m3u8",
+    "title" : "Ocean Memory"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-ocean-memory-lo-fi-chill.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/ocean-memory-lo-fi-chill",
+    "durationSeconds" : 234.6,
+    "id" : "holiznacc0-washed-up",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-washed-up/master.m3u8",
+    "title" : "Washed Up"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-ocean-memory-lo-fi-chill.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/ocean-memory-lo-fi-chill",
+    "durationSeconds" : 153.4,
+    "id" : "holiznacc0-cold-salt-water",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-cold-salt-water/master.m3u8",
+    "title" : "Cold (Salt) Water"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-ocean-memory-lo-fi-chill.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/ocean-memory-lo-fi-chill",
+    "durationSeconds" : 202.4,
+    "id" : "holiznacc0-currents-we-used-to-know",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-currents-we-used-to-know/master.m3u8",
+    "title" : "Currents We Used to Know"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-ocean-memory-lo-fi-chill.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/ocean-memory-lo-fi-chill",
+    "durationSeconds" : 164.6,
+    "id" : "holiznacc0-i-dont-understand-a-thing",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-i-dont-understand-a-thing/master.m3u8",
+    "title" : "I Don't Understand A Thing"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-simple-music-box.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/simple-music-box",
+    "durationSeconds" : 125.1,
+    "id" : "holiznacc0-music-box-1",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-music-box-1/master.m3u8",
+    "title" : "Music Box 1"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-simple-music-box.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/simple-music-box",
+    "durationSeconds" : 68.2,
+    "id" : "holiznacc0-music-box-2",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-music-box-2/master.m3u8",
+    "title" : "Music Box 2"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-simple-music-box.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/simple-music-box",
+    "durationSeconds" : 51.2,
+    "id" : "holiznacc0-music-box-3",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-music-box-3/master.m3u8",
+    "title" : "Music Box 3"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-simple-music-box.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/simple-music-box",
+    "durationSeconds" : 59.4,
+    "id" : "holiznacc0-music-box-4",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-music-box-4/master.m3u8",
+    "title" : "Music Box 4"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-simple-music-box.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/simple-music-box",
+    "durationSeconds" : 87.9,
+    "id" : "holiznacc0-music-box-5",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-music-box-5/master.m3u8",
+    "title" : "Music Box 5"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-simple-music-box.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/simple-music-box",
+    "durationSeconds" : 59.4,
+    "id" : "holiznacc0-music-box-6",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-music-box-6/master.m3u8",
+    "title" : "Music Box 6"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-simple-music-box.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/simple-music-box",
+    "durationSeconds" : 77.9,
+    "id" : "holiznacc0-music-box-7",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-music-box-7/master.m3u8",
+    "title" : "Music Box 7"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-simple-music-box.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/simple-music-box",
+    "durationSeconds" : 69.7,
+    "id" : "holiznacc0-music-box-8",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-music-box-8/master.m3u8",
+    "title" : "Music Box 8"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-simple-music-box.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/simple-music-box",
+    "durationSeconds" : 240,
+    "id" : "holiznacc0-music-box-9",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-music-box-9/master.m3u8",
+    "title" : "Music Box 9"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-simple-music-box.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/simple-music-box",
+    "durationSeconds" : 60.6,
+    "id" : "holiznacc0-music-box-10",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-music-box-10/master.m3u8",
+    "title" : "Music Box 10"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-simple-music-box.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/simple-music-box",
+    "durationSeconds" : 55.4,
+    "id" : "holiznacc0-music-box-11",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-music-box-11/master.m3u8",
+    "title" : "Music Box 11"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-simple-music-box.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/simple-music-box",
+    "durationSeconds" : 35.2,
+    "id" : "holiznacc0-music-box-12",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-music-box-12/master.m3u8",
+    "title" : "Music Box 12"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-simple-music-box.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/simple-music-box",
+    "durationSeconds" : 53.4,
+    "id" : "holiznacc0-music-box-13",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-music-box-13/master.m3u8",
+    "title" : "Music Box 13"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-simple-music-box.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/simple-music-box",
+    "durationSeconds" : 83.7,
+    "id" : "holiznacc0-music-box-14",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-music-box-14/master.m3u8",
+    "title" : "Music Box 14"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-simple-music-box.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/simple-music-box",
+    "durationSeconds" : 101.3,
+    "id" : "holiznacc0-music-box-15",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-music-box-15/master.m3u8",
+    "title" : "Music Box 15"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-simple-music-box.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/simple-music-box",
+    "durationSeconds" : 75.6,
+    "id" : "holiznacc0-music-box-16",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-music-box-16/master.m3u8",
+    "title" : "Music Box 16"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-simple-music-box.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/simple-music-box",
+    "durationSeconds" : 79.2,
+    "id" : "holiznacc0-music-box-17",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-music-box-17/master.m3u8",
+    "title" : "Music Box 17"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-simple-music-box.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/simple-music-box",
+    "durationSeconds" : 60,
+    "id" : "holiznacc0-music-box-18",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-music-box-18/master.m3u8",
+    "title" : "Music Box 18"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-spring-woke-me-up.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/spring-woke-me-up",
+    "durationSeconds" : 230.8,
+    "id" : "holiznacc0-feeling-human-again",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-feeling-human-again/master.m3u8",
+    "title" : "Feeling Human Again"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-spring-woke-me-up.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/spring-woke-me-up",
+    "durationSeconds" : 155.8,
+    "id" : "holiznacc0-toy-box",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-toy-box/master.m3u8",
+    "title" : "Toy Box"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-spring-woke-me-up.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/spring-woke-me-up",
+    "durationSeconds" : 135,
+    "id" : "holiznacc0-foley-of-man",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-foley-of-man/master.m3u8",
+    "title" : "Foley Of Man"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-spring-woke-me-up.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/spring-woke-me-up",
+    "durationSeconds" : 163.7,
+    "id" : "holiznacc0-hope-on-repeat",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-hope-on-repeat/master.m3u8",
+    "title" : "Hope On Repeat"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-spring-woke-me-up.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/spring-woke-me-up",
+    "durationSeconds" : 132,
+    "id" : "holiznacc0-spring-in-sight",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-spring-in-sight/master.m3u8",
+    "title" : "Spring In Sight"
+  },
+  {
+    "artist" : "HoliznaCC0",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-spring-woke-me-up.jpg",
+    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/spring-woke-me-up",
+    "durationSeconds" : 140.7,
+    "id" : "holiznacc0-seasonal-depression",
+    "license" : "CC0 1.0 Universal",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-seasonal-depression/master.m3u8",
+    "title" : "Seasonal Depression"
   }
 ]
