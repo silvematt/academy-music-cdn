@@ -1,0 +1,12 @@
+[
+  {
+    "artist" : "OceanKing",
+    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/oceanking-september.jpg",
+    "credit" : "OceanKing, Pixabay (track 219737)",
+    "durationSeconds" : 149.4,
+    "id" : "oceanking-september",
+    "license" : "Pixabay Content License",
+    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/oceanking-september/master.m3u8",
+    "title" : "September"
+  }
+]
