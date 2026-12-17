@@ -1,14 +1,5 @@
 [
-  {
-    "artist" : "HoliznaCC0",
-    "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-after-dark.jpg",
-    "credit" : "HoliznaCC0, https://freemusicarchive.org/music/holiznacc0/after-dark",
-    "durationSeconds" : 71,
-    "id" : "holiznacc0-its-a-trap",
-    "license" : "CC0 1.0 Universal",
-    "streamURL" : "https://silvematt.github.io/academy-music-cdn/hls/holiznacc0-its-a-trap/master.m3u8",
-    "title" : "ITS A TRAP"
-  },
+  
   {
     "artist" : "HoliznaCC0",
     "artworkURL" : "https://silvematt.github.io/academy-music-cdn/artwork/holiznacc0-after-dark.jpg",
